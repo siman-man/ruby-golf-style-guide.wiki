@@ -1,0 +1,1 @@
+ruby stdin stdout tips
