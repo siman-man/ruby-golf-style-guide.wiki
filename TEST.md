@@ -1,5 +1,0 @@
-test
-
-```ruby
-puts "hello"
-```
